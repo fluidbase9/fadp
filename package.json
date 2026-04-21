@@ -1,0 +1,61 @@
+{
+  "name": "fluid-fadp",
+  "version": "1.0.0",
+  "description": "Fluid Agentic DeFi Protocol — HTTP payment protocol for AI agents. Gate any API endpoint and let agents pay automatically with crypto.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./server": {
+      "import": "./dist/server.js",
+      "require": "./dist/server.js",
+      "types": "./dist/server.d.ts"
+    },
+    "./client": {
+      "import": "./dist/client.js",
+      "require": "./dist/client.js",
+      "types": "./dist/client.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "fadp",
+    "fluid-agentic-defi-protocol",
+    "ai-payments",
+    "agent-payments",
+    "http-402",
+    "crypto-paywall",
+    "defi",
+    "web3",
+    "agentic",
+    "x402-alternative"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fluidbase9/fadp"
+  },
+  "homepage": "https://fluidnative.com/fadp",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/express": "^4.17.0"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": { "optional": true }
+  }
+}
